@@ -1,0 +1,438 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+
+
+:root {
+  --navy:   #101b2d;   
+  --ink:    #1b2940;   
+  --muted:  #65738a;   
+  --accent: #63e0c0;   
+  --soft:   #f4f7fb;   
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;   /* stops fixed navbar covering section titles */
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: 'Manrope', sans-serif;
+}
+
+.navbar {
+  background: var(--navy);
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.55rem;
+  letter-spacing: -1px;
+}
+
+.navbar-brand span,
+.page-hero h1 span,
+.section-title span {
+  color: var(--accent);
+}
+
+.nav-link {
+  color: #d8e1ee !important;
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent) !important;
+}
+.hero {
+  min-height: 660px;
+  padding: 110px 0 85px;
+  color: white;
+  background:
+    radial-gradient(circle at 80% 30%, #294463 0, transparent 35%),
+    var(--navy);
+}
+
+.eyebrow {
+  color: #168e77;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero .eyebrow,
+.page-hero .eyebrow {
+  color: var(--accent);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 5.4rem); 
+  font-weight: 800;
+  letter-spacing: -3px;
+  line-height: 1.1;
+}
+
+.hero h2 {
+  margin-top: 15px;
+  color: #c4d2e4;
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+}
+
+.lead-copy {
+  max-width: 570px;
+  margin-top: 20px;
+  color: #b4c2d5;
+  font-size: 1.05rem;
+}
+.btn {
+  padding: 12px 23px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.btn-accent {
+  color: var(--navy);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.btn-accent:hover {
+  color: var(--navy);
+  background: #8aefd8;
+  border-color: #8aefd8;
+}
+
+.profile-circle {
+  display: inline-grid;
+  width: min(300px, 75vw);
+  aspect-ratio: 1;           
+  place-items: center;
+  border: 1px solid #63e0c0;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #284564, #17263d);
+  box-shadow: 0 25px 70px #0004;
+}
+.profile-circle span,
+.about-avatar {
+  display: grid;
+  width: 78%;
+  height: 78%;
+  place-items: center;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  color: var(--accent);
+  font: 800 5rem 'Manrope', sans-serif;
+  background: #ffffff0a;
+}
+.page-hero {
+  padding: 75px 0 70px;
+  color: white;
+  background: var(--navy);
+}
+
+.page-hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.page-hero p:last-child {
+  color: #b4c2d5;
+}
+
+
+/* ---------- 9. Sections & Headings ---------- */
+.section-padding {
+  padding: 90px 0;
+}
+
+.soft-bg {
+  background: var(--soft);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title {
+  margin: 8px 0;
+  color: var(--navy);
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+
+/* ---------- 10. Utility Classes ---------- */
+.narrow {
+  max-width: 780px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #168e77;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+
+/* ---------- 11. Cards (shared) ---------- */
+.info-card,
+.skill-box,
+.project-card,
+.contact-panel {
+  padding: 25px;
+  border: 1px solid #e6edf4;
+  border-radius: 13px;
+  background: white;
+}
+
+.card-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  place-items: center;
+  border-radius: 10px;
+  color: #087e68;
+  background: #dcf8f0;
+  font-weight: 800;
+}
+
+.info-card h3,
+.project-card h3,
+.timeline-item h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.info-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+
+/* ---------- 12. About Page ---------- */
+/* Overrides the shared avatar style from section 7 */
+.about-avatar {
+  width: 260px;
+  height: 260px;
+  margin: auto;
+  color: var(--accent);
+  background: linear-gradient(145deg, #284564, #17263d);
+  border-color: #63e0c0;
+}
+
+/* Personal detail rows (Name, Email, etc.) */
+.detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 15px;
+  border: 1px solid #e6edf4;
+  border-radius: 9px;
+}
+
+.detail strong {
+  color: var(--navy);
+}
+
+.detail span {
+  color: var(--muted);
+  text-align: right;
+}
+
+
+/* ---------- 13. Skills Page ---------- */
+.skill-box strong {
+  color: var(--navy);
+}
+
+.skill-box span {
+  color: #168e77;
+  font-weight: 700;
+}
+
+.progress {
+  height: 8px;
+  margin-top: 15px;
+  background: #e9eff5;
+}
+
+.progress-bar {
+  background: #25b897;
+}
+
+
+/* ---------- 14. Timeline ---------- */
+.timeline {
+  max-width: 760px;
+  margin: auto;
+  padding-left: 28px;
+  border-left: 2px solid #dce7ed;   /* vertical line */
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 35px 25px;
+}
+
+/* Green dot on the timeline line */
+.timeline-item:before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: -36px;
+  width: 16px;
+  height: 16px;
+  border: 4px solid white;
+  border-radius: 50%;
+  background: #25b897;
+  box-shadow: 0 0 0 2px #25b897;
+}
+
+
+/* ---------- 15. Projects Page ---------- */
+.project-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-art {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  color: #fff;
+  font: 800 3.5rem 'Manrope', sans-serif;
+}
+
+/* Gradient backgrounds for each project card */
+.art-one   { background: linear-gradient(135deg, #17334b, #2e8f86); }
+.art-two   { background: linear-gradient(135deg, #5a477e, #a77ba8); }
+.art-three { background: linear-gradient(135deg, #263d65, #5786a8); }
+
+/* Technology tags (HTML, CSS, etc.) */
+.tag {
+  display: inline-block;
+  margin: 3px 3px 0 0;
+  padding: 4px 9px;
+  border-radius: 20px;
+  color: #168e77;
+  background: #e2f8f1;
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+
+/* ---------- 16. Contact Page ---------- */
+.contact-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.contact-panel div {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-panel strong {
+  color: var(--navy);
+}
+
+.contact-panel a {
+  color: #168e77;
+  text-decoration: none;
+}
+
+.contact-panel a:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- 17. Footer ---------- */
+.footer {
+  padding: 24px 0;
+  color: #aebbd0;
+  background: var(--navy);
+  font-size: .9rem;
+}
+
+
+/* ---------- 18. Responsive (Mobile: below 576px) ---------- */
+@media (max-width: 575.98px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .nav-link {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    font-size: .85rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 85px 0 65px;
+    text-align: center;
+  }
+
+  .hero .d-flex {
+    justify-content: center;
+  }
+
+  .lead-copy {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Sections */
+  .section-padding {
+    padding: 65px 0;
+  }
+
+  /* About details stack vertically */
+  .detail {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .detail span {
+    text-align: left;
+  }
+
+  /* Contact items stack vertically */
+  .contact-panel {
+    flex-direction: column;
+  }
+}
